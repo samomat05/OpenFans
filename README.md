@@ -2,7 +2,7 @@
 
 A 4-channel 4-pin PWM PC fan controller powered by a single USB-C Power Delivery (PD) port. Designed in KiCad and running ESPHome on an ESP32, OpenFans supports automated thermal control via a 2-pin thermistor header, manual speed override via an onboard potentiometer, and full integration with Home Assistant.
 
-[docs/images/render.png]
+![docs/images/render.png]
 
 ## Key Specifications
 
@@ -40,10 +40,10 @@ OpenFans/
 ## Hardware Design
 
 ### Schematic
-[docs/images/schematic.png]
+![docs/images/schematic.png]
 
 ### PCB Layout & Routing
-[docs/images/traces.png]
+![docs/images/traces.png]
 
 ## Build & Flash
 
