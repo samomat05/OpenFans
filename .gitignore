@@ -1,0 +1,34 @@
+# KiCad backups, caches, and local project settings
+*-backups/
+*.kicad_prl
+*.bak
+*-bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+fp-info-cache
+*.lck
+~*.lck
+_autosave-*
+*.000
+*.bck
+*.erc
+*.drc
+*.tmp
+
+# ESPHome build artifacts and local secrets
+.esphome/
+secrets.yaml
+**/secrets.yaml
+
+# PlatformIO / ESP-IDF (if adding C/C++ firmware later)
+.pio/
+build/
+sdkconfig.old
+managed_components/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
