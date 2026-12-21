@@ -13,7 +13,7 @@ A 4-channel 4-pin PWM PC fan controller powered by a single USB-C Power Delivery
 - **EDA Tool:** KiCad (`hardware/`)
 
 ### Software & Firmware
-- **Microcontroller:** ESP32 *(update to exact module, e.g., ESP32-C6-WROOM-1)*
+- **Microcontroller:** ESP32-C6-WROOM-1 N8
 - **Language:** ESPHome YAML compiled to **C++**
 - **OS / Runtime:** **FreeRTOS** (via **ESP-IDF**)
 - **Control & Integration:** Native Home Assistant API over Wi-Fi (also compatible with custom C/C++ ESP-IDF or Arduino firmware)
@@ -57,7 +57,7 @@ OpenFans/
    esphome run firmware/openfans.yaml
    ```
 
-## Known Issues (Rev 1.0)
+## Known Issues (Rev 2.0)
 
 - **K7805 Footprint:** Verify the `K7805` regulator footprint before ordering—the library footprint originally used in this revision was incorrect.
 - **Production BOM (`DNP` Headers):** The fan headers are marked `DNP` in the existing `hardware/production/bom.csv` due to a label change. Regenerate the production files from `hardware/OpenFans.kicad_pcb` before fabrication/assembly.
