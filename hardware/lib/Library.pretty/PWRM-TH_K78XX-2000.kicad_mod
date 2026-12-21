@@ -1,0 +1,323 @@
+(footprint "PWRM-TH_K78XX-2000"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -6.75 0.75 270)
+		(layer "F.SilkS")
+		(uuid "4f13182b-811d-434b-a42a-a9eef05f2a78")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "~"
+		(at 0.01275 7.685 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "74af0572-af71-46bf-99ea-152d1b644ecf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://item.szlcsc.com/datasheet/K7805-1000R3/24168653.html"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "75079f2d-01bc-4b75-b33c-8245aff2df5a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Function:Buck-Boost Number of Outputs:2 Voltage - Supply:8V~36V Voltage - Supply:8V~36V Output Voltage Accuracy:±3% Output Voltage Accuracy:±3% Output Voltage:-5V；5V Output Voltage:-5V；5V Output Current(Max):1A；500mA Output Current(Max):1A；500mA Conversio"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d0b4ebdf-65b5-4427-bde2-5874c5e58561")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer Part" "K7805-1000R3"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "24800097-6f62-42bf-b54d-93cc8b02a7db")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "ZOEYGO(中逸光)"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "56a7abe1-e0d5-42c2-864c-3d5277a4a034")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Supplier Part" "C22466933"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "167f429a-ce1e-41f8-971c-a88f56859daf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Supplier" "LCSC"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f97a65d0-1ed4-4c64-b9c9-3526be8aa274")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC Part Name" "DC-DC模块电源 非隔离稳压单输出"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ef6bee48-d1f3-4fb6-a971-045b22522bab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -5.7405 -2.159)
+		(end -5.7405 6.841)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "b91223f6-58d7-4b33-a6b2-fe3ddea88a85")
+	)
+	(fp_line
+		(start -5.7345 -2.159)
+		(end 5.766 -2.159)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "f7911987-7f97-45d1-8961-21db7ea8561b")
+	)
+	(fp_line
+		(start 5.766 6.84)
+		(end 5.766 -2.159)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "c8c50947-f2d1-4527-9865-8a70ccfa6898")
+	)
+	(fp_line
+		(start 5.766 6.858)
+		(end -5.7355 6.858)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "fce22b4d-9067-46b3-b91c-30b30e037b5a")
+	)
+	(fp_poly
+		(pts
+			(arc
+				(start -5.727 -2)
+				(mid -5.6 -2.127)
+				(end -5.473 -2)
+			)
+			(xy -5.473 6.573) (xy 5.473 6.573) (xy 5.473 -1.873)
+			(arc
+				(start -5.3 -1.873)
+				(mid -5.427 -2)
+				(end -5.3 -2.127)
+			)
+			(arc
+				(start 5.6 -2.127)
+				(mid 5.689803 -2.089803)
+				(end 5.727 -2)
+			)
+			(arc
+				(start 5.727 6.7)
+				(mid 5.689803 6.789803)
+				(end 5.6 6.827)
+			)
+			(arc
+				(start -5.6 6.827)
+				(mid -5.689803 6.789803)
+				(end -5.727 6.7)
+			)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "Dwgs.User")
+		(uuid "7d872f8e-2f4e-424c-bb6d-a364ad0431e4")
+	)
+	(fp_poly
+		(pts
+			(xy -2.79 -0.15) (xy -2.29 -0.15) (xy -2.29 0.15) (xy -2.79 0.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.1")
+		(uuid "1cf68e62-d68d-497d-99ea-084a3dc5f826")
+	)
+	(fp_poly
+		(pts
+			(xy -0.25 -0.15) (xy 0.25 -0.15) (xy 0.25 0.15) (xy -0.25 0.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.1")
+		(uuid "1abc714e-94ac-49bd-9ec9-d1472638f691")
+	)
+	(fp_poly
+		(pts
+			(xy 2.29 -0.15) (xy 2.79 -0.15) (xy 2.79 0.15) (xy 2.29 0.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.1")
+		(uuid "309bacf6-3a69-44c0-8ec4-088af4d6a500")
+	)
+	(fp_line
+		(start -5.8 -2.142)
+		(end 5.8 -2.142)
+		(stroke
+			(width 0.051)
+			(type default)
+		)
+		(layer "User.2")
+		(uuid "87286536-dc04-44c1-a3cf-9eda516c19d0")
+	)
+	(fp_line
+		(start -5.8 6.858)
+		(end -5.8 -2.142)
+		(stroke
+			(width 0.051)
+			(type default)
+		)
+		(layer "User.2")
+		(uuid "59f6e7eb-36a2-40d2-bb10-0f9772e9ad43")
+	)
+	(fp_line
+		(start 5.8 -2.142)
+		(end 5.8 6.858)
+		(stroke
+			(width 0.051)
+			(type default)
+		)
+		(layer "User.2")
+		(uuid "0c1cf2e6-ce31-4728-9ea9-44a6ff9e9582")
+	)
+	(fp_line
+		(start 5.8 6.858)
+		(end -5.8 6.858)
+		(stroke
+			(width 0.051)
+			(type default)
+		)
+		(layer "User.2")
+		(uuid "2a19d1de-82ea-43c4-9fdf-7193e54a1d7c")
+	)
+	(fp_poly
+		(pts
+			(xy -5.744567 6.835039) (xy -5.777039 6.802567) (xy -5.822961 6.802567) (xy -5.855433 6.835039) (xy -5.855433 6.880961)
+			(xy -5.822961 6.913433) (xy -5.777039 6.913433) (xy -5.744567 6.880961)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.3")
+		(uuid "81c723a5-be97-47be-82a9-acda10403bd6")
+	)
+	(pad "1" thru_hole circle
+		(at 2.54 0)
+		(size 1.7 1.7)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "179b9cc1-a6e3-4671-bd47-0c8901500f66")
+	)
+	(pad "2" thru_hole circle
+		(at 0 0)
+		(size 1.7 1.7)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "7df3a3c7-1c18-4165-beed-4071b5258a3d")
+	)
+	(pad "3" thru_hole circle
+		(at -2.54 0)
+		(size 1.7 1.7)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 90)
+		(uuid "6e0ffeca-4201-4095-8070-53920a62a89c")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/EASYEDA_MODELS/PWRM-TH_L11.5-W9.0-H17.5-P2.54.step"
+		(offset
+			(xyz 0.013 -2.349 -3.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)
